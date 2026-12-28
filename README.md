@@ -55,6 +55,7 @@ After every sprint, developers discuss mistakes and improve their working proces
 
 ## 5. Analysis
 
+
 - Improves teamwork and communication.
 - Increases customer satisfaction.
 - Delivers software faster.
